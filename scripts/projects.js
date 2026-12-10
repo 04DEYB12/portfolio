@@ -37,7 +37,8 @@ const projects = [
         alt: "Blue Iris Cup — POS & Mini-Kiosk",
         description: "Developed a POS and self-service mini-kiosk system using the MVC architecture and Scrum methodology, streamlining cashier transactions, improving ordering efficiency, and enhancing the customer experience.",
         techstack: ["PHP", "MySQL", "HTML5", "TailwindCss", "JavaScript", "MVC", "SCRUM"],
-        role: "FULL-STACK DEVELOPER"
+        role: "FULL-STACK DEVELOPER",
+        link: "http://bicpos.infinityfree.me/index.html"
     },
     {
         title: "Faculty Performance Evaluation System",
